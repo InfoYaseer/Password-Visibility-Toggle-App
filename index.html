@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Hide | Show</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="page">
+    <section class="card">
+      <h1 class="title">Password</h1>
+      <p class="subtitle">Click the eye icon to show or hide.</p>
+
+      <div class="field">
+        <input
+          type="password"
+          placeholder="Enter your password"
+          id="password"
+          aria-label="Password"
+          autocomplete="current-password"
+        />
+
+        <button type="button" class="eye-btn" id="toggleBtn" aria-label="Show password">
+          <img src="images/eye-close.png" alt="" id="eyeicon" />
+        </button>
+      </div>
+
+      <p class="hint">Tip: Use a strong password with letters + numbers.</p>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
